@@ -1,5 +1,3 @@
-# NNT Website Documentation
-
 The series of pages hosted here document the 2016 rebuild of the theatre website. The content and template of the site is stored here on GitHub in a Git repository.
 
 ## Editing
