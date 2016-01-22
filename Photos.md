@@ -4,10 +4,10 @@ While site-wide image assets are stored in the repo we use SmugMug for storing p
 
 Navigate to [http://photos.newtheatre.org.uk](http://photos.newtheatre.org.uk), login and go to *"Website Photos"*, upload posters to *"Show Posters"* and everything else to *"Everything Else"*.
 
-To use a photo on the site you will need its **filename**. Select the info view:
+To use a photo on the site you will need its **URL**. Select the share view:
 
-![Info button](http://photos.newtheatre.org.uk/photos/i-FQWfMDz/0/O/i-FQWfMDz.png)
+![Share button](http://photos.newtheatre.org.uk/photos/i-SkcRjM3/0/O/i-SkcRjM3.png)
 
-Then copy the name, here that would be `18b_poster.jpg`.
+Select **Original** as the size and copy the **Photo Only** URL.
 
-![Info dialogue](http://photos.newtheatre.org.uk/photos/i-Dbprkxr/0/O/i-Dbprkxr.png)
+![Share dialogue](http://photos.newtheatre.org.uk/photos/i-x3ZkWFZ/0/O/i-x3ZkWFZ.png)
