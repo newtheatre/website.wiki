@@ -38,6 +38,6 @@ The front-matter allows specifying meta-data for the page, such as the title, wh
 
 ## Staging and Master
 
-When you make edits, make them to the `staging` branch. This will then be published at [staging.alpha.newtheatre.org.uk](http://staging.alpha.newtheatre.org.uk). If all is well then create a [https://github.com/newtheatre/website/compare/master...staging](pull request) to merge your changes into the live site.
+When you make edits, make them to the `staging` branch. This will then be published at [staging.alpha.newtheatre.org.uk](http://staging.alpha.newtheatre.org.uk). If all is well then create a [pull request](https://github.com/newtheatre/website/compare/master...staging) to merge your changes into the live site.
 
 ![Edit pipeline](http://i.imgur.com/yCKKx9o.png)
