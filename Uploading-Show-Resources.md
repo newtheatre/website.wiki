@@ -1,6 +1,6 @@
 There are a few different ways you can add to the Show Resources page on the website.
 
-Whichever option of file storage you opt for, you need to make sure the link field in `show_resources.yml` is updated to reflect the new location of the file.
+Whichever option of file storage you opt for, you need to make sure the link field in `show-resources.yml` is updated to reflect the new location of the file.
 
 1. GitHub
 
