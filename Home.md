@@ -6,8 +6,8 @@ _This project was started in 2016 by Will Pimblett and picked up in 2019 by Sam 
 
 There are several options for editing site content.
 
-- **[Forestry (/admin)](https://newtheatre.org.uk/admin)**: Probably the simplest. All the technical bits of the repo are hidden away.
-- **GitHub**: This site, navigate to a page and click the pencil.
+- **[Forestry (/admin)](https://newtheatre.org.uk/admin/)**: Probably the simplest. All the technical bits of the repo are hidden away.
+- **[GitHub](https://github.com/newtheatre/website/)**: This site, navigate to a page and click the pencil.
 - You can also edit pages on your local machine using a [git client](http://www.git-scm.com/downloads).
 
 Pages and posts are written in Markdown. Markdown is *"a lightweight and easy-to-use syntax for styling all forms of writing"*. See this [GitHub guide](https://guides.github.com/features/mastering-markdown/) for the basics, as we use the [Kramdown variant](http://kramdown.gettalong.org/syntax.html) see their docs for more advanced topics.
