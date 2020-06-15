@@ -1,6 +1,6 @@
 Show Resources are our way of offering downloads and links to files that will be useful for making shows at the theatre. 
 
-They are handled using an include tag, referencing either the single file or the group of files to list. See the include tags wiki page for more info on the include tag.
+They are handled using an include tag, referencing either the single file or the group of files to list. See the [include tags wiki page](https://github.com/newtheatre/website/wiki/Includes#resource-cards-resource_cardhtml) for more info on the include tag.
 
 # Show Resource Fields
 ## Name
