@@ -79,3 +79,6 @@ These includes render a card to offer resources. It also includes [`button.html`
 * **`group`**: Every show resource needs to be part of a group. This is how the site knows which resource(s) to render. 
 * `columns`: Integer from 1-3 for the number of columns to split the cards into. 
 That's it! Because individual resources don't get rendered, the include knows what to do with the rest based on the information in `show-resources.yml`.
+
+## Examples
+`{% include resource_card.html group="proposing-team" columns=2 %}`
