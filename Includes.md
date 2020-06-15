@@ -6,6 +6,13 @@ You will typically use an include as follows:
 The include name is given in brackets next to each heading below, and each section has at least one example.
 Arguments in bold are required. 
 
+# Contents List of Includes
+* [Buttons](#buttons-buttonhtml)
+* [Committee List](#committee-list-committeehtml)
+* [Dates](#dates-datehtml)
+* [External Links](#external-links-external-linkhtml)
+* [Resource Codes](#resource-cards-resource_cardhtml)
+
 *** 
 
 # Buttons (`button.html`)
@@ -45,10 +52,10 @@ This include will, by default, show all of the committee with their headshots. Y
 Things happen, deadlines come up, and you don't want to have to trawl through and find every instance of a date to amend it every few months when a new season comes round. So, just update the date in the datafile and job done. This shortcode include allows you to render those dates.
 
 ## Arguments
-There's only one argument: `date`
+There's only one (required) argument: **`date`**
 This should match the `alias` field for the date. However, it does do wildcard matching, so any date that contains this string will be included.
 
-If you include one date, it will appear inline. Otherwise, you'll get a bullet list.
+If it only matches one date, it will appear inline. Otherwise, you'll get a bullet list.
 
 ## Example
 `{% include date.html date="stuff" %}`
@@ -62,7 +69,7 @@ If you include one date, it will appear inline. Otherwise, you'll get a bullet l
 If you want to link to an external website, this shortcode include will pop a little indicator afterwards to show users that it's going to an external website.
 
 ## Arguments
-Again, just the one argument here. Just `link` to be your link.
+Again, just the one (required) argument here. Just **`link`** to be your link.
 
 ## Example
 `{% include external-link.html link="http://history.newtheatre.org.uk" %}`
