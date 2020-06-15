@@ -1,10 +1,12 @@
-The series of pages hosted here document the 2016 rebuild of the theatre website. The content and template of the site is stored here on GitHub in a Git repository. We use the [Jekyll static site generator](http://jekyllrb.com/).
+The series of pages hosted here document the 2019 rebuild of the theatre website. The content and template of the site is stored here on GitHub in a Git repository. We use the [Jekyll static site generator](http://jekyllrb.com/).
+
+_This project was started in 2016 by Will Pimblett and picked up in 2019 by Sam Osborne_
 
 ## Editing
 
 There are several options for editing site content.
 
-- **[Prose](http://prose.io/#newtheatre/website)**: Probably the simplest. All the technical bits of the repo are hidden away.
+- **[Forestry (/admin)](https://newtheatre.org.uk/admin)**: Probably the simplest. All the technical bits of the repo are hidden away.
 - **GitHub**: This site, navigate to a page and click the pencil.
 - You can also edit pages on your local machine using a [git client](http://www.git-scm.com/downloads).
 
@@ -17,9 +19,9 @@ HTML can and is interspersed in our Markdown files.
 Content is stored in a number of directories in the project repo.
 
 - `_content` is for site pages
-- `_posts` is for blog posts
+- `_data` holds data files for the committee, key dates and show resources.
 
-Page files are stored hierarchically, therefore to find the page for `/get-involved/direct/` would be `_content/get-involved/direct.md`.
+Page files are stored hierarchically, therefore to find the page for `/get-involved/` would be `_content/get-involved.md`.
 
 ## Page structure
 
@@ -35,9 +37,3 @@ Lorem ipsum dolor sit amet
 ```
 
 The front-matter allows specifying meta-data for the page, such as the title, what section the page belongs e.t.c. Everything that comes after is the page content. 
-
-## Staging and Master
-
-When you make edits, make them to the `staging` branch. This will then be published at [staging.alpha.newtheatre.org.uk](http://staging.alpha.newtheatre.org.uk). If all is well then create a [pull request](https://github.com/newtheatre/website/compare/master...staging) to merge your changes into the live site.
-
-![Edit pipeline](http://i.imgur.com/yCKKx9o.png)
