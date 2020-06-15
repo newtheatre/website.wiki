@@ -27,7 +27,7 @@ Page files are stored hierarchically, therefore to find the page for `/get-invol
 
 Pages consist of **front-matter** and **content**. The front-matter is at the top surrounded by three dashes `---`, the content follows. See the example below.
 
-```
+```yaml
 ---
 title: Get Involved
 section: get-involved
