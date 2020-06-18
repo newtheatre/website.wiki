@@ -1,6 +1,6 @@
 The ticket listings are provided to the website from the [Ticketing Website](https://ticketing.newtheatre.org.uk/). This is a Django website using the Django REST Framework API.
 
-The website allows you to display ticket listings on any page you'd like, through setting the `layout` to `whats-on`.
+The website allows you to display ticket listings on any page you'd like, through setting the `layout` to `whats-on`. Currently, the ticket listings will appear below the main content of the page (See [#90](https://github.com/newtheatre/website/issues/90)).
 
 ![Ticketing Full List](https://photos.smugmug.com/photos/i-MkKc5mz/0/d269a08f/M/i-MkKc5mz-M.png)
 
