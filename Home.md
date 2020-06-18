@@ -7,6 +7,8 @@ _This project was started in 2016 by Will Pimblett and picked up in 2019 by Sam 
 There are several options for editing site content.
 
 - **[Forestry (/admin)](https://newtheatre.org.uk/admin/)**: Probably the simplest. All the technical bits of the repo are hidden away.
+
+> When using Forestry, you have access to _Snippets_ which can be accessed using the `{}` button at the bottom of the editor. These can be used to add the [Includes](https://github.com/newtheatre/website/wiki/Includes) for things like show resources and committee roles.
 - **[GitHub](https://github.com/newtheatre/website/)**: This site, navigate to a page and click the pencil.
 - You can also edit pages on your local machine using a [git client](http://www.git-scm.com/downloads).
 
