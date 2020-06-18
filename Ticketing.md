@@ -4,11 +4,16 @@ The website allows you to display ticket listings on any page you'd like, throug
 
 ![Ticketing Full List](https://photos.smugmug.com/photos/i-MkKc5mz/0/d269a08f/M/i-MkKc5mz-M.png)
 
+# Which shows to display?
+
 When using the `whats-on` layout, you also need to supply a `shows_url`, which can display all of the shows, or filter to shows of a specific category (typically a season):
 * `shows_url: /api/shows`: All shows
 * `shows_url: /api/shows/filter/fringe`: All Fringe season shows 
+
 This is useful for things like the StuFF page, as shows may be advertised while In House shows are still ongoing.
 There is currently no way to selectively **exclude** categories. 
+
+# Formatting
 
 You can also modify the shows are displayed, by setting `mini_list` to `true`. It is `false` by default. When set to `false`, you get the large card-view list with posters that you find on the home page.
 
