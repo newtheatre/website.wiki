@@ -40,3 +40,18 @@ You can also host files elsewhere, such as on Google Drive, and paste the public
 **Best for sharing Drive items (docs, sheets) that aren't pdfs; things that change; or whole folders of content**
 
 Select the file, and select share. You will need to make sure that it is accessible with anyone who has the link (not just anyone in the organisation who has the link). You probably want those people to be view-only.
+
+### Still with pretty links
+
+You could even then make a new file on the website with a redirect, so you get a pretty link that redirects to a Google Drive file...
+
+Eg:
+
+```yml
+---
+permalink: "/static/packs/show-pack/"
+redirect_to: "https://drive.google.com/filelinkthingy"
+---
+```
+
+Thus, `htttps://newtheatre.org.uk/static/packs/show-pack/` would redirect to the externally hosted file.
