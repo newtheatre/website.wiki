@@ -21,7 +21,7 @@ Display a button to link to something.
 * **`link`**: The link to your page. Either starting with `/` for pages on the site, or with `https://` for other sites.
 * **`text`**: The text for the button to display
 * `color`: The button colour. Any of the [brand colours](https://newtheatre.org.uk/branding) eg `purple`, `purple-dark`, `stuff-crimson`.
-* `filetype`: Usually used in resource cards, this should be any font awesome icon that begins `file-`, such as `file-pdf` (though we also allow `folder`).
+* `filetype`: Usually used in resource cards. This is expecting a Font Awesome Icon that begins with `file-`, so to show `file-pdf`, you'd set `filetype` to `pdf` (though we also allow `folder` as the one and only exception to this). 
 * `wide`: Wide buttons will take up 100% of the width of the parent element.
 * `nogap` _(default: `false`)_: Set to `true` to remove the bottom margin (again, used in resource cards).
 
